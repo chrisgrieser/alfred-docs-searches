@@ -9517,6 +9517,188 @@
       "quicklookurl": "https://help.obsidian.md/community-plugins#Learn+more"
     },
     {
+      "title": "Connectors",
+      "match": "Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "subtitle": "Extending Obsidian",
+      "mods": {
+        "cmd": {
+          "arg": "Connectors"
+        }
+      },
+      "uid": "https://help.obsidian.md/connectors",
+      "arg": "https://help.obsidian.md/connectors",
+      "quicklookurl": "https://help.obsidian.md/connectors"
+    },
+    {
+      "title": "Install",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Install",
+      "match": "Install Install Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Install"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Install",
+      "quicklookurl": "https://help.obsidian.md/connectors#Install"
+    },
+    {
+      "title": "Claude",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Claude",
+      "match": "Claude Claude Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Claude"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Claude",
+      "quicklookurl": "https://help.obsidian.md/connectors#Claude"
+    },
+    {
+      "title": "ChatGPT",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#ChatGPT",
+      "match": "ChatGPT ChatGPT Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "ChatGPT"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#ChatGPT",
+      "quicklookurl": "https://help.obsidian.md/connectors#ChatGPT"
+    },
+    {
+      "title": "Antigravity",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Antigravity",
+      "match": "Antigravity Antigravity Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Antigravity"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Antigravity",
+      "quicklookurl": "https://help.obsidian.md/connectors#Antigravity"
+    },
+    {
+      "title": "Grok Bot",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Grok+Bot",
+      "match": "Grok Bot Grok Bot Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Grok Bot"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Grok+Bot",
+      "quicklookurl": "https://help.obsidian.md/connectors#Grok+Bot"
+    },
+    {
+      "title": "Muse",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Muse",
+      "match": "Muse Muse Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Muse"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Muse",
+      "quicklookurl": "https://help.obsidian.md/connectors#Muse"
+    },
+    {
+      "title": "Cursor",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Cursor",
+      "match": "Cursor Cursor Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Cursor"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Cursor",
+      "quicklookurl": "https://help.obsidian.md/connectors#Cursor"
+    },
+    {
+      "title": "Hermes Agent",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "match": "Hermes Agent Hermes Agent Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Hermes Agent"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "quicklookurl": "https://help.obsidian.md/connectors#Hermes+Agent"
+    },
+    {
+      "title": "Kiro",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Kiro",
+      "match": "Kiro Kiro Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Kiro"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Kiro",
+      "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
+    },
+    {
+      "title": "GitHub Copilot, OpenCode, and other agents",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode,+and+other+agents",
+      "match": "GitHub Copilot, OpenCode, and other agents GitHub Copilot, OpenCode, and other agents Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "GitHub Copilot, OpenCode, and other agents"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode,+and+other+agents",
+      "quicklookurl": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode,+and+other+agents"
+    },
+    {
+      "title": "Included skills",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Included+skills",
+      "match": "Included skills Included skills Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Included skills"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Included+skills",
+      "quicklookurl": "https://help.obsidian.md/connectors#Included+skills"
+    },
+    {
+      "title": "Requirements",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Requirements",
+      "match": "Requirements Requirements Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Requirements"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Requirements",
+      "quicklookurl": "https://help.obsidian.md/connectors#Requirements"
+    },
+    {
+      "title": "Privacy",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Privacy",
+      "match": "Privacy Privacy Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Privacy"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Privacy",
+      "quicklookurl": "https://help.obsidian.md/connectors#Privacy"
+    },
+    {
       "title": "Obsidian CLI",
       "match": "Obsidian CLI Obsidian CLI Extending Obsidian Extending Obsidian ",
       "subtitle": "Extending Obsidian",
@@ -20216,6 +20398,32 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`decode_uri`"
     },
     {
+      "title": "encode_uri",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`encode_uri`",
+      "match": " encode uri  `encode_uri` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`encode_uri`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`encode_uri`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`encode_uri`"
+    },
+    {
+      "title": "indent",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`indent`",
+      "match": " indent  `indent` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`indent`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`indent`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`indent`"
+    },
+    {
       "title": "kebab",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`kebab`",
@@ -20320,6 +20528,32 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`trim`"
     },
     {
+      "title": "truncate",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`truncate`",
+      "match": " truncate  `truncate` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`truncate`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`truncate`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`truncate`"
+    },
+    {
+      "title": "truncatewords",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`truncatewords`",
+      "match": " truncatewords  `truncatewords` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`truncatewords`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`truncatewords`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`truncatewords`"
+    },
+    {
       "title": "unescape",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`unescape`",
@@ -20385,6 +20619,19 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`blockquote`+"
     },
     {
+      "title": "bold",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`bold`",
+      "match": " bold  `bold` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`bold`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`bold`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`bold`"
+    },
+    {
       "title": "callout",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`callout`",
@@ -20396,6 +20643,71 @@
       },
       "arg": "https://help.obsidian.md/web-clipper/filters#`callout`",
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`callout`"
+    },
+    {
+      "title": "code",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`code`",
+      "match": " code  `code` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`code`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`code`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`code`"
+    },
+    {
+      "title": "code_block",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`code_block`",
+      "match": " code block  `code_block` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`code_block`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`code_block`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`code_block`"
+    },
+    {
+      "title": "comment",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`comment`",
+      "match": " comment  `comment` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`comment`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`comment`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`comment`"
+    },
+    {
+      "title": "embed",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`embed`",
+      "match": " embed  `embed` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`embed`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`embed`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`embed`"
+    },
+    {
+      "title": "escape_md",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`escape_md`",
+      "match": " escape md  `escape_md` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`escape_md`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`escape_md`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`escape_md`"
     },
     {
       "title": "footnote",
@@ -20424,6 +20736,58 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`fragment_link`"
     },
     {
+      "title": "h1 to h6",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`h1`+to+`h6`",
+      "match": " h1  to  h6  `h1` to `h6` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`h1` to `h6`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`h1`+to+`h6`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`h1`+to+`h6`"
+    },
+    {
+      "title": "hard_break",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`hard_break`",
+      "match": " hard break  `hard_break` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`hard_break`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`hard_break`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`hard_break`"
+    },
+    {
+      "title": "highlight",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`highlight`",
+      "match": " highlight  `highlight` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`highlight`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`highlight`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`highlight`"
+    },
+    {
+      "title": "hr",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`hr`",
+      "match": " hr  `hr` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`hr`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`hr`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`hr`"
+    },
+    {
       "title": "image ",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`image`+",
@@ -20435,6 +20799,19 @@
       },
       "arg": "https://help.obsidian.md/web-clipper/filters#`image`+",
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`image`+"
+    },
+    {
+      "title": "italic",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`italic`",
+      "match": " italic  `italic` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`italic`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`italic`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`italic`"
     },
     {
       "title": "link",
@@ -20463,6 +20840,45 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`list`"
     },
     {
+      "title": "math",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`math`",
+      "match": " math  `math` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`math`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`math`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`math`"
+    },
+    {
+      "title": "math_block",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`math_block`",
+      "match": " math block  `math_block` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`math_block`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`math_block`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`math_block`"
+    },
+    {
+      "title": "strike",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`strike`",
+      "match": " strike  `strike` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`strike`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`strike`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`strike`"
+    },
+    {
       "title": "table",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`table`",
@@ -20474,6 +20890,19 @@
       },
       "arg": "https://help.obsidian.md/web-clipper/filters#`table`",
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`table`"
+    },
+    {
+      "title": "table_pretty",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`table_pretty`",
+      "match": " table pretty  `table_pretty` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`table_pretty`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`table_pretty`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`table_pretty`"
     },
     {
       "title": "wikilink",
@@ -20697,6 +21126,19 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#Arrays+and+objects"
     },
     {
+      "title": "compact",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`compact`",
+      "match": " compact  `compact` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`compact`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`compact`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`compact`"
+    },
+    {
       "title": "first ",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`first`+",
@@ -20788,6 +21230,19 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`object`"
     },
     {
+      "title": "parse_json",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`parse_json`",
+      "match": " parse json  `parse_json` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`parse_json`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`parse_json`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`parse_json`"
+    },
+    {
       "title": "reverse",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`reverse`",
@@ -20814,6 +21269,19 @@
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`slice`"
     },
     {
+      "title": "sort",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`sort`",
+      "match": " sort  `sort` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`sort`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`sort`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`sort`"
+    },
+    {
       "title": "split",
       "subtitle": "Obsidian Web Clipper/Filters",
       "uid": "https://help.obsidian.md/web-clipper/filters#`split`",
@@ -20825,6 +21293,19 @@
       },
       "arg": "https://help.obsidian.md/web-clipper/filters#`split`",
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`split`"
+    },
+    {
+      "title": "sum",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`sum`",
+      "match": " sum  `sum` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`sum`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`sum`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`sum`"
     },
     {
       "title": "template",
@@ -20851,6 +21332,58 @@
       },
       "arg": "https://help.obsidian.md/web-clipper/filters#`unique`",
       "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`unique`"
+    },
+    {
+      "title": "where",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`where`",
+      "match": " where  `where` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`where`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`where`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`where`"
+    },
+    {
+      "title": "YAML",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#YAML",
+      "match": "YAML YAML Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "YAML"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#YAML",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#YAML"
+    },
+    {
+      "title": "yaml",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`yaml`",
+      "match": " yaml  `yaml` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`yaml`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`yaml`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`yaml`"
+    },
+    {
+      "title": "yaml_property",
+      "subtitle": "Obsidian Web Clipper/Filters",
+      "uid": "https://help.obsidian.md/web-clipper/filters#`yaml_property`",
+      "match": " yaml property  `yaml_property` Filters Filters Obsidian Web Clipper Obsidian Web Clipper ",
+      "mods": {
+        "cmd": {
+          "arg": "`yaml_property`"
+        }
+      },
+      "arg": "https://help.obsidian.md/web-clipper/filters#`yaml_property`",
+      "quicklookurl": "https://help.obsidian.md/web-clipper/filters#`yaml_property`"
     },
     {
       "title": "Highlighter",
@@ -22816,6 +23349,32 @@
       "quicklookurl": "https://help.obsidian.md/android#Widgets"
     },
     {
+      "title": "Add a widget",
+      "subtitle": "Obsidian/Obsidian for Android",
+      "uid": "https://help.obsidian.md/android#Add+a+widget",
+      "match": "Add a widget Add a widget Obsidian for Android Obsidian for Android Obsidian Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Add a widget"
+        }
+      },
+      "arg": "https://help.obsidian.md/android#Add+a+widget",
+      "quicklookurl": "https://help.obsidian.md/android#Add+a+widget"
+    },
+    {
+      "title": "Customizing widgets",
+      "subtitle": "Obsidian/Obsidian for Android",
+      "uid": "https://help.obsidian.md/android#Customizing+widgets",
+      "match": "Customizing widgets Customizing widgets Obsidian for Android Obsidian for Android Obsidian Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "Customizing widgets"
+        }
+      },
+      "arg": "https://help.obsidian.md/android#Customizing+widgets",
+      "quicklookurl": "https://help.obsidian.md/android#Customizing+widgets"
+    },
+    {
       "title": "Quick Settings tiles",
       "subtitle": "Obsidian/Obsidian for Android",
       "uid": "https://help.obsidian.md/android#Quick+Settings+tiles",
@@ -22829,17 +23388,30 @@
       "quicklookurl": "https://help.obsidian.md/android#Quick+Settings+tiles"
     },
     {
-      "title": "Shortcuts",
+      "title": "Add a tile",
       "subtitle": "Obsidian/Obsidian for Android",
-      "uid": "https://help.obsidian.md/android#Shortcuts",
-      "match": "Shortcuts Shortcuts Obsidian for Android Obsidian for Android Obsidian Obsidian ",
+      "uid": "https://help.obsidian.md/android#Add+a+tile",
+      "match": "Add a tile Add a tile Obsidian for Android Obsidian for Android Obsidian Obsidian ",
       "mods": {
         "cmd": {
-          "arg": "Shortcuts"
+          "arg": "Add a tile"
         }
       },
-      "arg": "https://help.obsidian.md/android#Shortcuts",
-      "quicklookurl": "https://help.obsidian.md/android#Shortcuts"
+      "arg": "https://help.obsidian.md/android#Add+a+tile",
+      "quicklookurl": "https://help.obsidian.md/android#Add+a+tile"
+    },
+    {
+      "title": "App shortcuts",
+      "subtitle": "Obsidian/Obsidian for Android",
+      "uid": "https://help.obsidian.md/android#App+shortcuts",
+      "match": "App shortcuts App shortcuts Obsidian for Android Obsidian for Android Obsidian Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "App shortcuts"
+        }
+      },
+      "arg": "https://help.obsidian.md/android#App+shortcuts",
+      "quicklookurl": "https://help.obsidian.md/android#App+shortcuts"
     },
     {
       "title": "Obsidian for iOS and iPadOS",
@@ -33411,6 +33983,188 @@
       "quicklookurl": "https://help.obsidian.md/themes#Lue+lisää"
     },
     {
+      "title": "Yhdistimet",
+      "match": "Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "subtitle": "fi/Obsidianin laajentaminen",
+      "mods": {
+        "cmd": {
+          "arg": "Yhdistimet"
+        }
+      },
+      "uid": "https://help.obsidian.md/connectors",
+      "arg": "https://help.obsidian.md/connectors",
+      "quicklookurl": "https://help.obsidian.md/connectors"
+    },
+    {
+      "title": "Asennus",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Asennus",
+      "match": "Asennus Asennus Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Asennus"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Asennus",
+      "quicklookurl": "https://help.obsidian.md/connectors#Asennus"
+    },
+    {
+      "title": "Claude",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Claude",
+      "match": "Claude Claude Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Claude"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Claude",
+      "quicklookurl": "https://help.obsidian.md/connectors#Claude"
+    },
+    {
+      "title": "ChatGPT",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#ChatGPT",
+      "match": "ChatGPT ChatGPT Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "ChatGPT"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#ChatGPT",
+      "quicklookurl": "https://help.obsidian.md/connectors#ChatGPT"
+    },
+    {
+      "title": "Antigravity",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Antigravity",
+      "match": "Antigravity Antigravity Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Antigravity"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Antigravity",
+      "quicklookurl": "https://help.obsidian.md/connectors#Antigravity"
+    },
+    {
+      "title": "Grok Bot",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Grok+Bot",
+      "match": "Grok Bot Grok Bot Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Grok Bot"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Grok+Bot",
+      "quicklookurl": "https://help.obsidian.md/connectors#Grok+Bot"
+    },
+    {
+      "title": "Muse",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Muse",
+      "match": "Muse Muse Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Muse"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Muse",
+      "quicklookurl": "https://help.obsidian.md/connectors#Muse"
+    },
+    {
+      "title": "Cursor",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Cursor",
+      "match": "Cursor Cursor Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Cursor"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Cursor",
+      "quicklookurl": "https://help.obsidian.md/connectors#Cursor"
+    },
+    {
+      "title": "Hermes Agent",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "match": "Hermes Agent Hermes Agent Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Hermes Agent"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "quicklookurl": "https://help.obsidian.md/connectors#Hermes+Agent"
+    },
+    {
+      "title": "Kiro",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Kiro",
+      "match": "Kiro Kiro Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Kiro"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Kiro",
+      "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
+    },
+    {
+      "title": "GitHub Copilot, OpenCode ja muut agentit",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+ja+muut+agentit",
+      "match": "GitHub Copilot, OpenCode ja muut agentit GitHub Copilot, OpenCode ja muut agentit Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "GitHub Copilot, OpenCode ja muut agentit"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+ja+muut+agentit",
+      "quicklookurl": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+ja+muut+agentit"
+    },
+    {
+      "title": "Mukana tulevat taidot",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Mukana+tulevat+taidot",
+      "match": "Mukana tulevat taidot Mukana tulevat taidot Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Mukana tulevat taidot"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Mukana+tulevat+taidot",
+      "quicklookurl": "https://help.obsidian.md/connectors#Mukana+tulevat+taidot"
+    },
+    {
+      "title": "Vaatimukset",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Vaatimukset",
+      "match": "Vaatimukset Vaatimukset Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Vaatimukset"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Vaatimukset",
+      "quicklookurl": "https://help.obsidian.md/connectors#Vaatimukset"
+    },
+    {
+      "title": "Yksityisyys",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#Yksityisyys",
+      "match": "Yksityisyys Yksityisyys Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "Yksityisyys"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Yksityisyys",
+      "quicklookurl": "https://help.obsidian.md/connectors#Yksityisyys"
+    },
+    {
       "title": "Yhteisöhakemisto",
       "match": "Yhteisöhakemisto Yhteisöhakemisto fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
       "subtitle": "fi/Obsidianin laajentaminen",
@@ -38037,6 +38791,188 @@
       },
       "arg": "https://help.obsidian.md/community-plugins#Meer+informatie",
       "quicklookurl": "https://help.obsidian.md/community-plugins#Meer+informatie"
+    },
+    {
+      "title": "Connectors",
+      "match": "Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "subtitle": "nl/Obsidian uitbreiden",
+      "mods": {
+        "cmd": {
+          "arg": "Connectors"
+        }
+      },
+      "uid": "https://help.obsidian.md/connectors",
+      "arg": "https://help.obsidian.md/connectors",
+      "quicklookurl": "https://help.obsidian.md/connectors"
+    },
+    {
+      "title": "Installeren",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Installeren",
+      "match": "Installeren Installeren Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Installeren"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Installeren",
+      "quicklookurl": "https://help.obsidian.md/connectors#Installeren"
+    },
+    {
+      "title": "Claude",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Claude",
+      "match": "Claude Claude Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Claude"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Claude",
+      "quicklookurl": "https://help.obsidian.md/connectors#Claude"
+    },
+    {
+      "title": "ChatGPT",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#ChatGPT",
+      "match": "ChatGPT ChatGPT Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "ChatGPT"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#ChatGPT",
+      "quicklookurl": "https://help.obsidian.md/connectors#ChatGPT"
+    },
+    {
+      "title": "Antigravity",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Antigravity",
+      "match": "Antigravity Antigravity Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Antigravity"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Antigravity",
+      "quicklookurl": "https://help.obsidian.md/connectors#Antigravity"
+    },
+    {
+      "title": "Grok Bot",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Grok+Bot",
+      "match": "Grok Bot Grok Bot Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Grok Bot"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Grok+Bot",
+      "quicklookurl": "https://help.obsidian.md/connectors#Grok+Bot"
+    },
+    {
+      "title": "Muse",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Muse",
+      "match": "Muse Muse Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Muse"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Muse",
+      "quicklookurl": "https://help.obsidian.md/connectors#Muse"
+    },
+    {
+      "title": "Cursor",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Cursor",
+      "match": "Cursor Cursor Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Cursor"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Cursor",
+      "quicklookurl": "https://help.obsidian.md/connectors#Cursor"
+    },
+    {
+      "title": "Hermes Agent",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "match": "Hermes Agent Hermes Agent Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Hermes Agent"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Hermes+Agent",
+      "quicklookurl": "https://help.obsidian.md/connectors#Hermes+Agent"
+    },
+    {
+      "title": "Kiro",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Kiro",
+      "match": "Kiro Kiro Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Kiro"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Kiro",
+      "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
+    },
+    {
+      "title": "GitHub Copilot, OpenCode en andere agents",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+en+andere+agents",
+      "match": "GitHub Copilot, OpenCode en andere agents GitHub Copilot, OpenCode en andere agents Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "GitHub Copilot, OpenCode en andere agents"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+en+andere+agents",
+      "quicklookurl": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+en+andere+agents"
+    },
+    {
+      "title": "Inbegrepen vaardigheden",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Inbegrepen+vaardigheden",
+      "match": "Inbegrepen vaardigheden Inbegrepen vaardigheden Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Inbegrepen vaardigheden"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Inbegrepen+vaardigheden",
+      "quicklookurl": "https://help.obsidian.md/connectors#Inbegrepen+vaardigheden"
+    },
+    {
+      "title": "Vereisten",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Vereisten",
+      "match": "Vereisten Vereisten Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Vereisten"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Vereisten",
+      "quicklookurl": "https://help.obsidian.md/connectors#Vereisten"
+    },
+    {
+      "title": "Privacy",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#Privacy",
+      "match": "Privacy Privacy Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "Privacy"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#Privacy",
+      "quicklookurl": "https://help.obsidian.md/connectors#Privacy"
     },
     {
       "title": "Obsidian CLI",
