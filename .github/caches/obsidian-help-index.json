@@ -9647,6 +9647,19 @@
       "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
     },
     {
+      "title": "OpenClaw",
+      "subtitle": "Extending Obsidian/Connectors",
+      "uid": "https://help.obsidian.md/connectors#OpenClaw",
+      "match": "OpenClaw OpenClaw Connectors Connectors Extending Obsidian Extending Obsidian ",
+      "mods": {
+        "cmd": {
+          "arg": "OpenClaw"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#OpenClaw",
+      "quicklookurl": "https://help.obsidian.md/connectors#OpenClaw"
+    },
+    {
       "title": "GitHub Copilot, OpenCode, and other agents",
       "subtitle": "Extending Obsidian/Connectors",
       "uid": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode,+and+other+agents",
@@ -34113,6 +34126,19 @@
       "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
     },
     {
+      "title": "OpenClaw",
+      "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
+      "uid": "https://help.obsidian.md/connectors#OpenClaw",
+      "match": "OpenClaw OpenClaw Yhdistimet Yhdistimet fi/Obsidianin laajentaminen fi/Obsidianin laajentaminen ",
+      "mods": {
+        "cmd": {
+          "arg": "OpenClaw"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#OpenClaw",
+      "quicklookurl": "https://help.obsidian.md/connectors#OpenClaw"
+    },
+    {
       "title": "GitHub Copilot, OpenCode ja muut agentit",
       "subtitle": "fi/Obsidianin laajentaminen/Yhdistimet",
       "uid": "https://help.obsidian.md/connectors#GitHub+Copilot,+OpenCode+ja+muut+agentit",
@@ -38921,6 +38947,19 @@
       },
       "arg": "https://help.obsidian.md/connectors#Kiro",
       "quicklookurl": "https://help.obsidian.md/connectors#Kiro"
+    },
+    {
+      "title": "OpenClaw",
+      "subtitle": "nl/Obsidian uitbreiden/Connectors",
+      "uid": "https://help.obsidian.md/connectors#OpenClaw",
+      "match": "OpenClaw OpenClaw Connectors Connectors nl/Obsidian uitbreiden nl/Obsidian uitbreiden ",
+      "mods": {
+        "cmd": {
+          "arg": "OpenClaw"
+        }
+      },
+      "arg": "https://help.obsidian.md/connectors#OpenClaw",
+      "quicklookurl": "https://help.obsidian.md/connectors#OpenClaw"
     },
     {
       "title": "GitHub Copilot, OpenCode en andere agents",
