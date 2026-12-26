@@ -83,6 +83,7 @@ the directory `./devdocs/icons/{keyword}.png`. PRs are welcome.
 - `man`: man pages (and their options) at [mankier](https://www.mankier.com/)
 - `tldr`: tl;dr pages
 - `rumdl`: rumdl rules
+- `hs2`: Hammerspoon 2 API docs
 
 ### Utilities
 - `color`: named CSS colors
