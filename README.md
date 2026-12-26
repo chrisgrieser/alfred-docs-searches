@@ -4,7 +4,9 @@
 ![Latest release](https://img.shields.io/github/v/release/chrisgrieser/alfred-docs-searches?label=Latest%20Release&style=plastic)
 
 Search hundreds of documentation sites from DevDocs and other sources via
-Alfred. [Recommended by the Alfred team.](https://www.alfredapp.com/blog/tips-and-tricks/workflows-for-design-and-development/)
+Alfred.
+
+[Recommended by the Alfred team.](https://www.alfredapp.com/blog/tips-and-tricks/workflows-for-design-and-development/)
 
 <img alt="Showcase" width=70% src="https://github.com/chrisgrieser/alfred-docs-searches/assets/73286100/5113c565-4f1a-49a8-842c-271255ee08f2">
 
@@ -48,12 +50,15 @@ selection, such as
 ### Pinning specific versions
 1. In the workflow configuration, go to the `pinned devdocs versions` section.
    (Depending on your screen height, you might have to scroll down.)
+
 2. The versions available are listed under the key `slug` in [this json
    file](https://devdocs.io/docs.json).
+
 3. The replacements take the form `alfred_keyword:pinned_version`, one version
    change per line. For example, to pin the `node` and `python` use:
 
    ```txt
+
    node:node~18_lts
    ```
 
@@ -76,13 +81,13 @@ the directory `./devdocs/icons/{keyword}.png`. PRs are welcome.
 - `sc`: shellcheck wiki
 - `pandoc`: pandoc user manual
 - `wt`: WezTerm docs
-- `yq`: yq docs
+- `yq`: `yq` docs
 - `oh`: Obsidian help
 - `odd`: Obsidian developer docs
 - `ddg`: DuckDuckGo help pages
 - `man`: man pages (and their options) at [mankier](https://www.mankier.com/)
-- `tldr`: tl;dr pages
-- `rumdl`: rumdl rules
+- `tldr`: `tl;dr` pages
+- `rumdl`: `rumdl` rules
 - `hs2`: Hammerspoon 2 API docs
 
 ### Utilities

@@ -1,2 +1,7 @@
 DevDocs
+Hammerspoon
 UTI
+WezTerm
+frontmost
+shellcheck
+yq
