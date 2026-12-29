@@ -55,7 +55,7 @@ async function run() {
 
 	// HELP SITES THEMSELVES
 	const officialDocs = officialDocsJson.tree
-		.filter((/** @type {{ path: string; }} */ item) => item.path.match(/en\/.*\.md/))
+		.filter((/** @type {{ path: string; }} */ item) => item.path.match(/^en\/.*\.md/))
 		.map((/** @type {{ path: string; }} */ item) => item.path);
 
 	for (let path of officialDocs) {
